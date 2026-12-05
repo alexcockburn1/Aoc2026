@@ -52,6 +52,6 @@ def part2(input_: list[list[tuple[int, int]]]) -> int:
     return count_squares
 
 if __name__ == "__main__":
-    parsed = parse(Path("data/inputs/day03.txt"))
+    parsed = parse(Path("../../data/inputs/day03.txt"))
     print(part1(parsed))
     print(part2(parsed))

@@ -31,6 +31,6 @@ def part2(program: str) -> int:
 
 
 if __name__ == "__main__":
-    program = (get_input(Path("data/inputs/day02.txt")))
+    program = (get_input(Path("../../data/inputs/day02.txt")))
     # print(part1(program))
     print(part2(program))

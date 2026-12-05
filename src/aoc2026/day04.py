@@ -26,7 +26,7 @@ def part2(input_: list[str]) -> int:
 
 
 if __name__ == "__main__":
-    input_ = get_input(Path("data/inputs/day04.txt"))
+    input_ = get_input(Path("../../data/inputs/day04.txt"))
     print(part1(input_))
     print(part2(input_))
 

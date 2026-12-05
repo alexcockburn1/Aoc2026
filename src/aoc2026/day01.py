@@ -25,6 +25,6 @@ def part2(path: Path) -> int:
 
 
 if __name__ == "__main__":
-    input_path = Path("data/inputs/day01.txt")
+    input_path = Path("../../data/inputs/day01.txt")
     print(part1(input_path))
     print(part2(input_path))
