@@ -1,6 +1,6 @@
 from collections import Counter
+from collections.abc import Iterator
 from pathlib import Path
-from typing import Iterator
 
 
 def get_input(file: Path) -> Iterator[str]:
@@ -12,8 +12,10 @@ def get_input(file: Path) -> Iterator[str]:
 def solve(path: Path, reverse: bool) -> int:
     input_data = [int(n) for n in get_input(path)]
     c = Counter(input_data)
-    top3 = sorted([(k, v) for k, v in c.items()], key=lambda p: p[1], reverse=reverse)[:3]
-    return top3[0][0]*top3[1][0]*top3[2][0]
+    top3 = sorted([(k, v) for k, v in c.items()], key=lambda p: p[1], reverse=reverse)[
+        :3
+    ]
+    return top3[0][0] * top3[1][0] * top3[2][0]
 
 
 def part1(path: Path) -> int:

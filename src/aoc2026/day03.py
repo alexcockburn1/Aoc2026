@@ -22,7 +22,7 @@ def part1(input_: list[list[tuple[int, int]]]) -> int:
         if len(row) == 1:
             continue
         for i in range(len(row)):
-            for j in range(i+1, len(row)):
+            for j in range(i + 1, len(row)):
                 nw = row[i]
                 ne = row[j]
                 candidate_side_length = ne[1] - nw[1]
@@ -50,6 +50,7 @@ def part2(input_: list[list[tuple[int, int]]]) -> int:
                 # print(c1, c2, c3, c4)
                 count_squares += 1
     return count_squares
+
 
 if __name__ == "__main__":
     parsed = parse(Path("../../data/inputs/day03.txt"))

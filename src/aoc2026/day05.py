@@ -1,6 +1,5 @@
-from typing import Callable, Any
-
 import math
+from collections.abc import Callable
 from pathlib import Path
 
 
@@ -14,11 +13,11 @@ def append_(to_append: int) -> Callable[[int], int]:
 
 
 def mult(to_mult: int) -> Callable[[int], int | int]:
-    return lambda val: to_mult*val
+    return lambda val: to_mult * val
 
 
 def div(to_div: int) -> Callable[[int], int]:
-    return lambda val: math.floor(val/to_div)
+    return lambda val: math.floor(val / to_div)
 
 
 def sub(from_: int, to: int) -> Callable[[int], int]:
@@ -39,6 +38,7 @@ def clamp_op(op: Callable[[int], int]) -> Callable[[int], int]:
         if res < 10000:
             return res
         return val
+
     return clamp
 
 
@@ -69,8 +69,7 @@ def part2(ops):
 
 
 def part1() -> int:
-   return sum(push_buttons({0}, 3, example_ops))
-
+    return sum(push_buttons({0}, 3, example_ops))
 
 
 if __name__ == "__main__":
